@@ -117,3 +117,9 @@ Please see the following files for the complete license texts:
 - `LICENSE`
 - `LICENSE-MIT`
 - `LICENSE-GPL`
+
+## © Copyright
+
+Copyright © 2026 Vishnu Varma Chintala Palli Patta
+
+Hybrid Cognitive Cell Network (HCCN) is an original research project developed for cognitive AI and future AGI-oriented memory systems.

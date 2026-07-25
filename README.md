@@ -1,7 +1,7 @@
 # Hybrid Cognitive Cell Network (HCCN) v1.0
 
 A novel knowledge graph data structure built for cognitive AI systems.
-Built by Vishnu — NeuraGen Foundation
+Built by Vishnu Varma
 
 ---
 

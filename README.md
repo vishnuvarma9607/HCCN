@@ -1,7 +1,7 @@
 # Hybrid Cognitive Cell Network (HCCN) v1.0
 
 A novel knowledge graph data structure built for cognitive AI systems.
-Built by Vishnu Varma
+Built by Vishnu Varma Chintala Palli Patta
 
 ---
 
@@ -100,6 +100,20 @@ Nodes      | Insert Time | Memory
 
 ## Author
 
-Varma Vishnu
-NeuraGen Foundation
+Vishnu Varma Chintala Palli Patta
 github.com/vishnuvarma9607
+
+## 📜 License
+
+Hybrid Cognitive Cell Network (HCCN) is **dual-licensed**.
+
+You may use this software under **either** of the following licenses:
+
+- **MIT License** – A permissive open-source license that allows commercial and non-commercial use.
+- **GNU General Public License v3.0 (GPL-3.0)** – A copyleft license that requires derivative works to remain open source.
+
+Please see the following files for the complete license texts:
+
+- `LICENSE`
+- `LICENSE-MIT`
+- `LICENSE-GPL`
